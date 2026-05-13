@@ -1,0 +1,11 @@
+{
+    "ciudad": "madrid",
+    "alergias": [],
+    "gustos": [
+        "picante"
+    ],
+    "odios": [
+        "cilantro"
+    ],
+    "aventura": 8
+}

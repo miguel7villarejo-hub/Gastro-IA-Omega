@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "pizzeria paco",
+        "comida": "italiana",
+        "puntos": "5"
+    },
+    {
+        "nombre": "maria",
+        "comida": "peruana",
+        "puntos": "4"
+    },
+    {
+        "nombre": "concha",
+        "comida": "mediterranea",
+        "puntos": "5"
+    }
+]
